@@ -35,7 +35,7 @@
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
     <!-- Supplies Microsoft.WebApplication.targets when Visual Studio is not installed, such as under the dotnet CLI. -->
     <PackageReference Include="MSBuild.Microsoft.VisualStudio.Web.targets" Version="14.0.0.3" PrivateAssets="all" />
-    <PackageReference Include="Antlr" Version="3.4.1.9004" />
+    <PackageReference Include="Antlr" Version="3.5.0.2" />
     <PackageReference Include="Bower" Version="1.3.11" />
     <PackageReference Include="EntityFramework" Version="6.1.1" />
     <PackageReference Include="Microsoft.AspNet.Identity.Core" Version="2.2.0" />
