@@ -52,7 +52,7 @@
     <PackageReference Include="Newtonsoft.Json" Version="6.0.4" />
     <PackageReference Include="Node.js" Version="0.10.28" />
     <PackageReference Include="NoGit" Version="0.0.8" />
-    <PackageReference Include="WebGrease" Version="1.5.2" />
+    <PackageReference Include="WebGrease" Version="1.6.0" />
   </ItemGroup>
 
   <ItemGroup>
